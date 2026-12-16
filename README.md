@@ -12,7 +12,7 @@ El objetivo del proyecto es diseñar e implementar una base de datos normalizada
 
 ## Diagrama Entidad-Relación / Modelo Relacional
 
-![Diagrama Entidad-Relación](docs/diagrama_er.png)
+![Diagrama Entidad-Relación](docs/Diagrama-er.png)
 
 ---
 
